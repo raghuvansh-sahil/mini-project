@@ -32,7 +32,7 @@ The system is built using the **Mesa** agent-based modeling framework and featur
 ## Steps to Run
 1. **Clone the repository**
 ```bash
-git clone <url>
+git clone https://github.com/raghuvansh-sahil/mini-project
 cd mini-project
 ```
 
